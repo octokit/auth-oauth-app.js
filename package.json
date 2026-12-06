@@ -28,7 +28,7 @@
     "@octokit/auth-oauth-device": "^8.0.5",
     "@octokit/auth-oauth-user": "^6.0.4",
     "@octokit/request": "^10.0.16",
-    "@octokit/types": "^18.0.0",
+    "@octokit/types": "^19.0.0",
     "universal-user-agent": "^7.0.0"
   },
   "devDependencies": {
